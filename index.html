@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Mapa obrazu – Pociąg EP09</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #eef2f7;
+            text-align: center;
+            padding: 20px;
+        }
+
+        h1 {
+            color: #003366;
+        }
+
+        img {
+            border: 4px solid #003366;
+            border-radius: 12px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.3);
+            max-width: 90%;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Interaktywna mapa obrazu — EP09 + wagony</h1>
+
+<img src="ep09.jpg" alt="Pociąg EP09" usemap="#mapapociagow">
+
+<map name="mapapociagow">
+
+    <!-- 1. Lokomotywa EP09 — prostokąt -->
+    <area shape="rect"
+          coords="150,200,600,550"
+          href="lokomotywa.html"
+          alt="Lokomotywa EP09">
+
+    <!-- 2. Koło lokomotywy — okrąg -->
+    <area shape="circle"
+          coords="300,560,55"
+          href="kolo.html"
+          alt="Koło lokomotywy">
+
+    <!-- 3. Pierwszy wagon — wielokąt -->
+    <area shape="poly"
+          coords="600,250, 950,250, 980,550, 600,550"
+          href="wagon.html"
+          alt="Wagon pasażerski">
+
+    <!-- 4. Obszar domyślny – kliknięcie poza elementy -->
+    <area shape="default"
+          href="info.html"
+          alt="Informacje o pociągu">
+
+</map>
+
+<p>Kliknij na lokomotywę, koło lub wagon aby zobaczyć opis.</p>
+
+</body>
+</html>
